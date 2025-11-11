@@ -1,0 +1,2301 @@
+CShapes Conversion - Country Analysis
+Total unique countries: 250
+Countries by year:
+1886: 128 countries
+  - Afghanistan
+  - Alaska
+  - Algeria
+  - Angola
+  - Argentina
+  - Austria-Hungary
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Bhutan
+  - Bokhara
+  - Bolivia
+  - Bosnia
+  - Botswana
+  - Brazil
+  - British Bechuanaland
+  - British Somaliland (Somaliland Republic)
+  - Bulgaria
+  - Cambodia (Kampuchea)
+  - Canada
+  - Cape Colony
+  - Cape Verde
+  - Chile
+  - China
+  - Colombia
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cuba
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Ethiopia
+  - Fiji
+  - France
+  - French Guyana
+  - Gabon
+  - German Solomon Islands
+  - German Togoland
+  - Germany (Prussia)
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Herzegovina
+  - Honduras
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Kamerun
+  - Khiva
+  - Korea
+  - Lagos
+  - Lesotho
+  - Liberia
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malta
+  - Martinique
+  - Mauritius
+  - Mexico
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Namibia
+  - Natal
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Guinea (German New Guinea) (Kaiser Wilhelmsland)
+  - New South Wales
+  - New Zealand
+  - Newfoundland
+  - Nicaragua
+  - Oil Rivers Protectorate
+  - Oman
+  - Orange Free State
+  - Papua
+  - Paraguay
+  - Perak
+  - Peru
+  - Philippines
+  - Portugal
+  - Puerto Rico
+  - Queensland
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Selangore
+  - Senegal
+  - Serbia
+  - Sierra Leone
+  - South Australia
+  - Spain
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Straits Settlements
+  - Surinam
+  - Sweden
+  - Switzerland
+  - Tasmania
+  - Thailand
+  - Transvaal
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Unfederated Malay States
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Victoria
+  - Vietnam (Annam/Cochin China/Tonkin)
+  - Western Australia
+1896: 150 countries
+  - Afghanistan
+  - Alaska
+  - Algeria
+  - Angola
+  - Argentina
+  - Austria-Hungary
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bokhara
+  - Bolivia
+  - Bosnia
+  - Botswana
+  - Brazil
+  - British Somaliland (Somaliland Republic)
+  - Brunei
+  - Bulgaria
+  - Cambodia (Kampuchea)
+  - Canada
+  - Cape Colony
+  - Cape Verde
+  - Chile
+  - China
+  - Colombia
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Ethiopia
+  - Federated Malay States
+  - Fiji
+  - France
+  - French Guyana
+  - French West Africa
+  - Gabon
+  - Gambia
+  - German Solomon Islands
+  - German Togoland
+  - Germany (Prussia)
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Herzegovina
+  - Honduras
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Italian Somaliland
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Kamerun
+  - Kenya
+  - Khiva
+  - Korea
+  - Lagos
+  - Laos
+  - Lesotho
+  - Liberia
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Maldives
+  - Malta
+  - Martinique
+  - Mauritius
+  - Mexico
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Namibia
+  - Natal
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Guinea (German New Guinea) (Kaiser Wilhelmsland)
+  - New South Wales
+  - New Zealand
+  - Newfoundland
+  - Nicaragua
+  - Oil Rivers Protectorate
+  - Oman
+  - Orange Free State
+  - Pahang
+  - Papua
+  - Paraguay
+  - Perak
+  - Peru
+  - Philippines
+  - Portugal
+  - Puerto Rico
+  - Queensland
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Sabah (North Borneo)
+  - Sarawak
+  - Selangore
+  - Senegal
+  - Serbia
+  - Sierra Leone
+  - Solomon Islands
+  - South Australia
+  - Spain
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Straits Settlements
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Tasmania
+  - Thailand
+  - Transvaal
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - Unfederated Malay States
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Victoria
+  - Vietnam (Annam/Cochin China/Tonkin)
+  - Western Australia
+  - Zanzibar
+  - Zimbabwe (Rhodesia)
+1906: 154 countries
+  - Afghanistan
+  - Alaska
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria-Hungary
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bokhara
+  - Bolivia
+  - Bosnia
+  - Botswana
+  - Brazil
+  - British Somaliland (Somaliland Republic)
+  - Brunei
+  - Bulgaria
+  - Cambodia (Kampuchea)
+  - Canada
+  - Cape Colony
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Ethiopia
+  - Federated Malay States
+  - Fiji
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - German Togoland
+  - Germany (Prussia)
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Hawaii
+  - Herzegovina
+  - Honduras
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Italian Somaliland
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Kamerun
+  - Kenya
+  - Khiva
+  - Korea
+  - Lagos
+  - Laos
+  - Lesotho
+  - Liberia
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Namibia
+  - Natal
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Guinea (German New Guinea) (Kaiser Wilhelmsland)
+  - New Zealand
+  - Newfoundland
+  - Nicaragua
+  - Niger
+  - Northeastern Rhodesia
+  - Northern Nigeria
+  - Northwestern Rhodesia
+  - Norway
+  - Oman
+  - Orange Free State
+  - Panama
+  - Papua
+  - Paraguay
+  - Peru
+  - Philippines
+  - Portugal
+  - Puerto Rico
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Sabah (North Borneo)
+  - Sarawak
+  - Senegal
+  - Serbia
+  - Sierra Leone
+  - Solomon Islands
+  - Southern Nigeria
+  - Southern Sakhalin Island
+  - Spain
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Straits Settlements
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Transvaal
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - Unfederated Malay States
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam (Annam/Cochin China/Tonkin)
+  - Zanzibar
+  - Zimbabwe (Rhodesia)
+1916: 152 countries
+  - Afghanistan
+  - Alaska
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria-Hungary
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bokhara
+  - Bolivia
+  - Botswana
+  - Brazil
+  - British Somaliland (Somaliland Republic)
+  - Brunei
+  - Bulgaria
+  - Cambodia (Kampuchea)
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Ethiopia
+  - Federated Malay States
+  - Fiji
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - German Togoland
+  - Germany (Prussia)
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Hawaii
+  - Honduras
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Italian Somaliland
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Kamerun
+  - Kenya
+  - Khiva
+  - Korea
+  - Laos
+  - Lesotho
+  - Liberia
+  - Libya
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Guinea (German New Guinea) (Kaiser Wilhelmsland)
+  - New Zealand
+  - Newfoundland
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Panama
+  - Papua
+  - Paraguay
+  - Peru
+  - Philippines
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Sabah (North Borneo)
+  - Sarawak
+  - Senegal
+  - Serbia
+  - Sierra Leone
+  - Solomon Islands
+  - South Africa
+  - Southern Sakhalin Island
+  - Spain
+  - Spanish Morocco
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Straits Settlements
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Tibet
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - Unfederated Malay States
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam (Annam/Cochin China/Tonkin)
+  - Zambia
+  - Zanzibar
+  - Zimbabwe (Rhodesia)
+1926: 169 countries
+  - Afghanistan
+  - Alaska
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Botswana
+  - Brazil
+  - British Cameroons
+  - British Somaliland (Somaliland Republic)
+  - British Togoland
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Czechoslovakia
+  - Danzig
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Estonia
+  - Ethiopia
+  - Federated Malay States
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - Germany (Prussia)
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Hawaii
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Italian Somaliland
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kenya
+  - Korea
+  - Laos
+  - Latvia
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Lithuania
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Guinea (German New Guinea) (Kaiser Wilhelmsland)
+  - New Zealand
+  - Newfoundland
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Palestine
+  - Panama
+  - Papua
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda-Urundi
+  - Sabah (North Borneo)
+  - Sarawak
+  - Senegal
+  - Sierra Leone
+  - Solomon Islands
+  - South Africa
+  - Southern Sakhalin Island
+  - Spain
+  - Spanish Morocco
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Straits Settlements
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Tibet
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - Unfederated Malay States
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam (Annam/Cochin China/Tonkin)
+  - Yemen (Arab Republic of Yemen)
+  - Yugoslavia
+  - Zambia
+  - Zanzibar
+  - Zimbabwe (Rhodesia)
+1936: 170 countries
+  - Afghanistan
+  - Alaska
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Botswana
+  - Brazil
+  - British Cameroons
+  - British Somaliland (Somaliland Republic)
+  - British Togoland
+  - Brunei
+  - Bulgaria
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Czechoslovakia
+  - Danzig
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Estonia
+  - Ethiopia
+  - Federated Malay States
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - Germany (Prussia)
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Hawaii
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Inini
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Italian Somaliland
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kenya
+  - Korea
+  - Laos
+  - Latvia
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Lithuania
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Guinea (German New Guinea) (Kaiser Wilhelmsland)
+  - New Zealand
+  - Newfoundland
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Palestine
+  - Panama
+  - Papua
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda-Urundi
+  - Sabah (North Borneo)
+  - Sarawak
+  - Saudi Arabia
+  - Senegal
+  - Sierra Leone
+  - Solomon Islands
+  - South Africa
+  - Southern Sakhalin Island
+  - Spain
+  - Spanish Morocco
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Straits Settlements
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Tibet
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - Unfederated Malay States
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam (Annam/Cochin China/Tonkin)
+  - Yemen (Arab Republic of Yemen)
+  - Yugoslavia
+  - Zambia
+  - Zanzibar
+  - Zimbabwe (Rhodesia)
+1946: 172 countries
+  - Aden
+  - Afghanistan
+  - Alaska
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Botswana
+  - Brazil
+  - British Cameroons
+  - British Somaliland (Somaliland Republic)
+  - British Togoland
+  - Brunei
+  - Bulgaria
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Czechoslovakia
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Aden Protectorate
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Ethiopia
+  - Federated Malay States
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - German Democratic Republic
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Hawaii
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Inini
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Italian Somaliland
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Laos
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Guinea (German New Guinea) (Kaiser Wilhelmsland)
+  - New Zealand
+  - Newfoundland
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Palestine
+  - Panama
+  - Papua
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda-Urundi
+  - Sabah (North Borneo)
+  - Sarawak
+  - Saudi Arabia
+  - Senegal
+  - Sierra Leone
+  - Singapore
+  - Solomon Islands
+  - South Africa
+  - Spain
+  - Spanish Morocco
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Straits Settlements
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Tibet
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - Unfederated Malay States
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam (Annam/Cochin China/Tonkin)
+  - Yemen (Arab Republic of Yemen)
+  - Yugoslavia
+  - Zambia
+  - Zanzibar
+  - Zimbabwe (Rhodesia)
+1956: 169 countries
+  - Aden
+  - Afghanistan
+  - Alaska
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Botswana
+  - Brazil
+  - British Cameroons
+  - British Somaliland (Somaliland Republic)
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Czechoslovakia
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Aden Protectorate
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Ethiopia
+  - Federation of Rhodesia and Nyasaland
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - Gaza
+  - German Democratic Republic
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Hawaii
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Israel
+  - Italian Somaliland
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Laos
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda-Urundi
+  - Sabah (North Borneo)
+  - Sarawak
+  - Saudi Arabia
+  - Senegal
+  - Sierra Leone
+  - Singapore
+  - Solomon Islands
+  - South Africa
+  - Southern zone of Spanish Morocco
+  - Spain
+  - Spanish Morocco
+  - Spanish West Africa
+  - Sri Lanka (Ceylon)
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam, Democratic Republic of
+  - Vietnam, Republic of
+  - West Bank
+  - West Irian (Dutch New Guinea)
+  - Yemen (Arab Republic of Yemen)
+  - Yugoslavia
+  - Zanzibar
+1966: 163 countries
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria
+  - Bahamas
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Burundi
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Czechoslovakia
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Ethiopia
+  - Federation of South Arabia
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - Gaza
+  - German Democratic Republic
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Kuwait
+  - Laos
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda
+  - Saudi Arabia
+  - Senegal
+  - Sierra Leone
+  - Singapore
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - Spain
+  - Spanish Sahara
+  - Sri Lanka (Ceylon)
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam, Democratic Republic of
+  - Vietnam, Republic of
+  - West Bank
+  - West Irian (Dutch New Guinea)
+  - Yemen (Arab Republic of Yemen)
+  - Yugoslavia
+  - Zambia
+  - Zimbabwe (Rhodesia)
+1976: 160 countries
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria
+  - Bahamas
+  - Bahrain
+  - Bangladesh
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Burundi
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Czechoslovakia
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Ethiopia
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - German Democratic Republic
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Kuwait
+  - Laos
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda
+  - Saudi Arabia
+  - Senegal
+  - Sierra Leone
+  - Singapore
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - Spain
+  - Sri Lanka (Ceylon)
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam, Democratic Republic of
+  - Yemen (Arab Republic of Yemen)
+  - Yemen, People's Republic of
+  - Yugoslavia
+  - Zambia
+  - Zimbabwe (Rhodesia)
+1986: 159 countries
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Australia
+  - Austria
+  - Bahamas
+  - Bahrain
+  - Bangladesh
+  - Barbados
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Burundi
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Cuba
+  - Cyprus
+  - Czechoslovakia
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Ethiopia
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - German Democratic Republic
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Kuwait
+  - Laos
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Luxembourg
+  - Madagascar (Malagasy)
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda
+  - Saudi Arabia
+  - Senegal
+  - Sierra Leone
+  - Singapore
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - Spain
+  - Sri Lanka (Ceylon)
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Uganda
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Venezuela
+  - Vietnam, Democratic Republic of
+  - Yemen (Arab Republic of Yemen)
+  - Yemen, People's Republic of
+  - Yugoslavia
+  - Zambia
+  - Zimbabwe (Rhodesia)
+1996: 177 countries
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Armenia
+  - Australia
+  - Austria
+  - Azerbaijan
+  - Bahamas
+  - Bahrain
+  - Bangladesh
+  - Barbados
+  - Belarus (Byelorussia)
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Bosnia-Herzegovina
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Burundi
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Croatia
+  - Cuba
+  - Cyprus
+  - Czech Republic
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Estonia
+  - Ethiopia
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - Georgia
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kazakhstan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Kuwait
+  - Kyrgyz Republic
+  - Laos
+  - Latvia
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Lithuania
+  - Luxembourg
+  - Macedonia (FYROM/North Macedonia)
+  - Madagascar (Malagasy)
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Moldova
+  - Mongolia
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda
+  - Saudi Arabia
+  - Senegal
+  - Sierra Leone
+  - Singapore
+  - Slovakia
+  - Slovenia
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - Spain
+  - Sri Lanka (Ceylon)
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tajikistan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Turkmenistan
+  - Uganda
+  - Ukraine
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Uzbekistan
+  - Venezuela
+  - Vietnam, Democratic Republic of
+  - Yemen (Arab Republic of Yemen)
+  - Yugoslavia
+  - Zambia
+  - Zimbabwe (Rhodesia)
+2006: 180 countries
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Armenia
+  - Australia
+  - Austria
+  - Azerbaijan
+  - Bahamas
+  - Bahrain
+  - Bangladesh
+  - Barbados
+  - Belarus (Byelorussia)
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Bosnia-Herzegovina
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Burundi
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Croatia
+  - Cuba
+  - Cyprus
+  - Czech Republic
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Estonia
+  - Ethiopia
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - Georgia
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kazakhstan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Kuwait
+  - Kyrgyz Republic
+  - Laos
+  - Latvia
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Lithuania
+  - Luxembourg
+  - Macedonia (FYROM/North Macedonia)
+  - Madagascar (Malagasy)
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Moldova
+  - Mongolia
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda
+  - Saudi Arabia
+  - Senegal
+  - Serbia
+  - Sierra Leone
+  - Singapore
+  - Slovakia
+  - Slovenia
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - Spain
+  - Sri Lanka (Ceylon)
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tajikistan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Turkmenistan
+  - Uganda
+  - Ukraine
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Uzbekistan
+  - Venezuela
+  - Vietnam, Democratic Republic of
+  - Yemen (Arab Republic of Yemen)
+  - Yugoslavia
+  - Zambia
+  - Zimbabwe (Rhodesia)
+2016: 181 countries
+  - Afghanistan
+  - Albania
+  - Algeria
+  - Angola
+  - Argentina
+  - Armenia
+  - Australia
+  - Austria
+  - Azerbaijan
+  - Bahamas
+  - Bahrain
+  - Bangladesh
+  - Barbados
+  - Belarus (Byelorussia)
+  - Belgium
+  - Belize
+  - Benin
+  - Bhutan
+  - Bolivia
+  - Bosnia-Herzegovina
+  - Botswana
+  - Brazil
+  - Brunei
+  - Bulgaria
+  - Burkina Faso (Upper Volta)
+  - Burundi
+  - Cambodia (Kampuchea)
+  - Cameroon
+  - Canada
+  - Cape Verde
+  - Central African Republic
+  - Chad
+  - Chile
+  - China
+  - Colombia
+  - Comoros
+  - Congo
+  - Congo, Democratic Republic of (Zaire)
+  - Costa Rica
+  - Cote D'Ivoire
+  - Croatia
+  - Cuba
+  - Cyprus
+  - Czech Republic
+  - Denmark
+  - Djibouti
+  - Dominican Republic
+  - East Timor
+  - Ecuador
+  - Egypt
+  - El Salvador
+  - Equatorial Guinea
+  - Eritrea
+  - Estonia
+  - Ethiopia
+  - Fiji
+  - Finland
+  - France
+  - French Guyana
+  - French Polynesia
+  - Gabon
+  - Gambia
+  - Georgia
+  - German Federal Republic
+  - Ghana
+  - Greece
+  - Guadeloupe
+  - Guatemala
+  - Guinea
+  - Guinea-Bissau
+  - Guyana
+  - Haiti
+  - Honduras
+  - Hungary
+  - Iceland
+  - India
+  - Indonesia
+  - Iran (Persia)
+  - Iraq
+  - Ireland
+  - Israel
+  - Italy/Sardinia
+  - Jamaica
+  - Japan
+  - Jordan
+  - Kazakhstan
+  - Kenya
+  - Korea, People's Republic of
+  - Korea, Republic of
+  - Kosovo
+  - Kuwait
+  - Kyrgyz Republic
+  - Laos
+  - Latvia
+  - Lebanon
+  - Lesotho
+  - Liberia
+  - Libya
+  - Lithuania
+  - Luxembourg
+  - Macedonia (FYROM/North Macedonia)
+  - Madagascar (Malagasy)
+  - Malawi
+  - Malaysia
+  - Maldives
+  - Mali
+  - Malta
+  - Martinique
+  - Mauritania
+  - Mauritius
+  - Mexico
+  - Moldova
+  - Mongolia
+  - Montenegro
+  - Morocco
+  - Mozambique
+  - Myanmar (Burma)
+  - Namibia
+  - Nepal
+  - Netherlands
+  - New Caledonia and Dependencies
+  - New Zealand
+  - Nicaragua
+  - Niger
+  - Nigeria
+  - Norway
+  - Oman
+  - Pakistan
+  - Panama
+  - Papua New Guinea
+  - Paraguay
+  - Peru
+  - Philippines
+  - Poland
+  - Portugal
+  - Puerto Rico
+  - Qatar
+  - Reunion
+  - Rumania
+  - Russia (Soviet Union)
+  - Rwanda
+  - Saudi Arabia
+  - Senegal
+  - Serbia
+  - Sierra Leone
+  - Singapore
+  - Slovakia
+  - Slovenia
+  - Solomon Islands
+  - Somalia
+  - South Africa
+  - South Sudan
+  - Spain
+  - Sri Lanka (Ceylon)
+  - Sudan
+  - Surinam
+  - Swaziland (Eswatini)
+  - Sweden
+  - Switzerland
+  - Syria
+  - Taiwan
+  - Tajikistan
+  - Tanzania (Tanganyika)
+  - Thailand
+  - Togo
+  - Trinidad and Tobago
+  - Tunisia
+  - Turkey (Ottoman Empire)
+  - Turkmenistan
+  - Uganda
+  - Ukraine
+  - United Arab Emirates
+  - United Kingdom
+  - United States of America
+  - Uruguay
+  - Uzbekistan
+  - Venezuela
+  - Vietnam, Democratic Republic of
+  - Yemen (Arab Republic of Yemen)
+  - Zambia
+  - Zimbabwe (Rhodesia)
